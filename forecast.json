@@ -1,0 +1,17 @@
+[
+    {
+        "data": "2026-12-30",
+        "temperature": 8.6,
+        "weather": "Slight rain showers"
+    },
+    {
+        "data": "2026-12-31",
+        "temperature": 8.6,
+        "weather": "Slight rain showers"
+    },
+    {
+        "data": "2027-01-01",
+        "temperature": 7.9,
+        "weather": "Slight rain showers"
+    }
+]
